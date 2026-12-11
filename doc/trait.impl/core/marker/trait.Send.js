@@ -1,0 +1,9 @@
+(function() {
+    const implementors = Object.fromEntries([["Cache",[["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Send.html\" title=\"trait core::marker::Send\">Send</a> for <a class=\"struct\" href=\"Cache/AssetMemoryMap/CacheStats/struct.Struct.html\" title=\"struct Cache::AssetMemoryMap::CacheStats::Struct\">Struct</a>",0,1,["Cache::AssetMemoryMap::CacheStats::Struct"]],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Send.html\" title=\"trait core::marker::Send\">Send</a> for <a class=\"struct\" href=\"Cache/PathCanon/CacheStats/struct.Struct.html\" title=\"struct Cache::PathCanon::CacheStats::Struct\">Struct</a>",0,1,["Cache::PathCanon::CacheStats::Struct"]],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Send.html\" title=\"trait core::marker::Send\">Send</a> for <a class=\"struct\" href=\"Cache/AssetMemoryMap/Entry/struct.Struct.html\" title=\"struct Cache::AssetMemoryMap::Entry::Struct\">Struct</a><div class=\"where\">where\n    MmapInner: <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Send.html\" title=\"trait core::marker::Send\">Send</a>,\n    &amp;'static <a class=\"primitive\" href=\"https://doc.rust-lang.org/nightly/std/primitive.str.html\">str</a>: <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Send.html\" title=\"trait core::marker::Send\">Send</a>,\n    RawVecInner: <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Send.html\" title=\"trait core::marker::Send\">Send</a>,</div>",0,1,["Cache::AssetMemoryMap::Entry::Struct"]]]]]);
+    if (window.register_implementors) {
+        window.register_implementors(implementors);
+    } else {
+        window.pending_implementors = implementors;
+    }
+})()
+//{"start":59,"fragment_lengths":[1609]}
