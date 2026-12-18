@@ -1,2 +1,2 @@
-createSrcSidebar('[["Cache",["",[["AssetMemoryMap",[],["CacheStats.rs","Clear.rs","Entry.rs","Invalidate.rs","LoadOrInsert.rs","Map.rs","MimeFromExtension.rs","Stats.rs"]],["PathCanon",[],["Cache.rs","CacheStats.rs","Canonicalize.rs","CanonicalizeUncached.rs","Clear.rs","Invalidate.rs","SpawnDiagnosticLogger.rs","Stats.rs"]]],["AssetMemoryMap.rs","Library.rs","PathCanon.rs"]]]]');
-//{"start":19,"fragment_lengths":[360]}
+createSrcSidebar('[["Cache",["",[["AssetMemoryMap",[],["CacheStat.rs","Clear.rs","Entry.rs","Invalidate.rs","LoadOrInsert.rs","MIMEFromExtension.rs","Map.rs","Stat.rs"]],["PathCanon",[],["Cache.rs","CacheStat.rs","Canonicalize.rs","CanonicalizeUncached.rs","Clear.rs","Invalidate.rs","SpawnDiagnosticLogger.rs","Stat.rs"]]],["Assembly.rs","AssetMemoryMap.rs","Library.rs","PathCanon.rs","Template.rs"]]]]');
+//{"start":19,"fragment_lengths":[384]}
