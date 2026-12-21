@@ -1,9 +1,0 @@
-(function() {
-    const implementors = Object.fromEntries([["Cache",[["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html\" title=\"trait core::marker::Sync\">Sync</a> for <a class=\"struct\" href=\"Cache/AssetMemoryMap/CacheStat/struct.Struct.html\" title=\"struct Cache::AssetMemoryMap::CacheStat::Struct\">Struct</a>",0,1,["Cache::AssetMemoryMap::CacheStat::Struct"]],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html\" title=\"trait core::marker::Sync\">Sync</a> for <a class=\"struct\" href=\"Cache/PathCanon/CacheStat/struct.Struct.html\" title=\"struct Cache::PathCanon::CacheStat::Struct\">Struct</a>",0,1,["Cache::PathCanon::CacheStat::Struct"]],["impl <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html\" title=\"trait core::marker::Sync\">Sync</a> for <a class=\"struct\" href=\"Cache/AssetMemoryMap/Entry/struct.Struct.html\" title=\"struct Cache::AssetMemoryMap::Entry::Struct\">Struct</a><div class=\"where\">where\n    MmapInner: <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html\" title=\"trait core::marker::Sync\">Sync</a>,\n    RawVecInner: <a class=\"trait\" href=\"https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html\" title=\"trait core::marker::Sync\">Sync</a>,</div>",0,1,["Cache::AssetMemoryMap::Entry::Struct"]]]]]);
-    if (window.register_implementors) {
-        window.register_implementors(implementors);
-    } else {
-        window.pending_implementors = implementors;
-    }
-})()
-//{"start":59,"fragment_lengths":[1352]}
