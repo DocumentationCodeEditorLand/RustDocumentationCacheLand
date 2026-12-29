@@ -1,1 +1,0 @@
-window.SIDEBAR_ITEMS = {"constant":["FORBIDDEN_DEPS","FORBIDDEN_TOKENS"],"fn":["Check","Deps_Of","Facades_Of","Report","Scan_Text"],"type":["Summary"]};
