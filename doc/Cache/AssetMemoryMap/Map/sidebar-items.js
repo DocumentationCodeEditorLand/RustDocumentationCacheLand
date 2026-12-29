@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["Fn"],"mod":["Budget","DefaultBudget","EntryBytes","EvictOverBudget","Insert"]};
