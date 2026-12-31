@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"struct":["Struct"]};
+window.SIDEBAR_ITEMS = {"struct":["AssetCacheStatKind","AssetMemoryMapCacheStat"],"type":["AssetCacheStat"]};

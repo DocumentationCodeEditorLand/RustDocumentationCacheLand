@@ -65,7 +65,7 @@
 <a href=#65 id=65 data-nosnippet>65</a>///
 <a href=#66 id=66 data-nosnippet>66</a>/// let entry = LoadOrInsert::Fn(Path::new("/path/to/asset.js")).unwrap();
 <a href=#67 id=67 data-nosnippet>67</a>/// ```
-<a href=#68 id=68 data-nosnippet>68</a></span><span class="kw">pub fn </span>Fn(Path:<span class="kw-2">&amp;</span>Path) -&gt; std::io::Result&lt;Arc&lt;Entry::Struct&gt;&gt; {
+<a href=#68 id=68 data-nosnippet>68</a></span><span class="kw">pub fn </span>Fn(Path:<span class="kw-2">&amp;</span>Path) -&gt; std::io::Result&lt;Arc&lt;Entry::AssetMemoryMapEntryRow&gt;&gt; {
 <a href=#69 id=69 data-nosnippet>69</a>	<span class="kw">if let </span><span class="prelude-val">Some</span>(Existing) =
 <a href=#70 id=70 data-nosnippet>70</a>		Map::Fn().read().ok().and_then(|Map| Map.get(Path).cloned())
 <a href=#71 id=71 data-nosnippet>71</a>	{
@@ -80,7 +80,7 @@
 <a href=#80 id=80 data-nosnippet>80</a>
 <a href=#81 id=81 data-nosnippet>81</a>	<span class="kw">let </span>Length = Metadata.len() <span class="kw">as </span>usize;
 <a href=#82 id=82 data-nosnippet>82</a>
-<a href=#83 id=83 data-nosnippet>83</a>	<span class="kw">let </span>ETag = Entry::Struct::WeakETag(
+<a href=#83 id=83 data-nosnippet>83</a>	<span class="kw">let </span>ETag = Entry::AssetMemoryMapEntryRow::WeakETag(
 <a href=#84 id=84 data-nosnippet>84</a>		Metadata
 <a href=#85 id=85 data-nosnippet>85</a>			.modified()
 <a href=#86 id=86 data-nosnippet>86</a>			.ok()
@@ -109,7 +109,7 @@
 <a href=#109 id=109 data-nosnippet>109</a>
 <a href=#110 id=110 data-nosnippet>110</a>	<span class="kw">let </span>MIME = MIMEFromExtension::Fn(Path);
 <a href=#111 id=111 data-nosnippet>111</a>
-<a href=#112 id=112 data-nosnippet>112</a>	<span class="kw">let </span>MarkerEntry = Arc::new(Entry::Struct {
+<a href=#112 id=112 data-nosnippet>112</a>	<span class="kw">let </span>MarkerEntry = Arc::new(Entry::AssetMemoryMapEntryRow {
 <a href=#113 id=113 data-nosnippet>113</a>		Brotli,
 <a href=#114 id=114 data-nosnippet>114</a>		ETag,
 <a href=#115 id=115 data-nosnippet>115</a>		LastUsed:std::sync::atomic::AtomicU64::new(Tick::Fn()),

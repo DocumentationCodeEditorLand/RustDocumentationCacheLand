@@ -2,7 +2,7 @@
 <a href=#2 id=2 data-nosnippet>2</a>//!
 <a href=#3 id=3 data-nosnippet>3</a>//! ## Contract
 <a href=#4 id=4 data-nosnippet>4</a>//!
-<a href=#5 id=5 data-nosnippet>5</a>//! - `Fn() -&gt; CacheStat::Struct`: scans `AssetMemoryMap::Map::Fn()` and sums
+<a href=#5 id=5 data-nosnippet>5</a>//! - `Fn() -&gt; CacheStat::AssetCacheStat`: scans `AssetMemoryMap::Map::Fn()` and sums
 <a href=#6 id=6 data-nosnippet>6</a>//!   the entry count, uncompressed bytes, brotli entry count and brotli bytes.
 <a href=#7 id=7 data-nosnippet>7</a>//! - `MUST` derive every field from the map contents, not from counters kept
 <a href=#8 id=8 data-nosnippet>8</a>//!   beside it.
@@ -18,12 +18,12 @@
 <a href=#18 id=18 data-nosnippet>18</a>///
 <a href=#19 id=19 data-nosnippet>19</a>/// # Returns
 <a href=#20 id=20 data-nosnippet>20</a>///
-<a href=#21 id=21 data-nosnippet>21</a>/// A [`CacheStat::Struct`] containing:
+<a href=#21 id=21 data-nosnippet>21</a>/// A [`CacheStat::AssetCacheStat`] container row containing:
 <a href=#22 id=22 data-nosnippet>22</a>/// - `Entries` — number of cached entries.
 <a href=#23 id=23 data-nosnippet>23</a>/// - `BrotliEntries` — entries that have a pre-compressed brotli sibling.
 <a href=#24 id=24 data-nosnippet>24</a>/// - `Bytes` — total uncompressed bytes across all entries.
 <a href=#25 id=25 data-nosnippet>25</a>/// - `BrotliBytes` — total pre-compressed brotli bytes.
-<a href=#26 id=26 data-nosnippet>26</a></span><span class="kw">pub fn </span>Fn() -&gt; CacheStat::Struct {
+<a href=#26 id=26 data-nosnippet>26</a></span><span class="kw">pub fn </span>Fn() -&gt; CacheStat::AssetCacheStat {
 <a href=#27 id=27 data-nosnippet>27</a>	<span class="kw">let </span><span class="kw-2">mut </span>Bytes = <span class="number">0usize</span>;
 <a href=#28 id=28 data-nosnippet>28</a>
 <a href=#29 id=29 data-nosnippet>29</a>	<span class="kw">let </span><span class="kw-2">mut </span>Entries = <span class="number">0usize</span>;
@@ -50,8 +50,24 @@
 <a href=#50 id=50 data-nosnippet>50</a>		}
 <a href=#51 id=51 data-nosnippet>51</a>	}
 <a href=#52 id=52 data-nosnippet>52</a>
-<a href=#53 id=53 data-nosnippet>53</a>	CacheStat::Struct { BrotliBytes, BrotliEntries, Bytes, Entries }
-<a href=#54 id=54 data-nosnippet>54</a>}
-<a href=#55 id=55 data-nosnippet>55</a>
-<a href=#56 id=56 data-nosnippet>56</a><span class="kw">use </span><span class="kw">crate</span>::AssetMemoryMap::{CacheStat, Map};
+<a href=#53 id=53 data-nosnippet>53</a>	<span class="kw">let </span><span class="kw-2">mut </span>Row = CacheStat::AssetCacheStat::From_Body(
+<a href=#54 id=54 data-nosnippet>54</a>		String::from(<span class="string">"Cache.AssetMemoryMap"</span>),
+<a href=#55 id=55 data-nosnippet>55</a>		CacheStat::AssetMemoryMapCacheStat { BrotliBytes, BrotliEntries, Bytes, Entries },
+<a href=#56 id=56 data-nosnippet>56</a>	);
+<a href=#57 id=57 data-nosnippet>57</a>
+<a href=#58 id=58 data-nosnippet>58</a>	Row.Status = Common::Notice::NoticeStatus::Enum::Reachable;
+<a href=#59 id=59 data-nosnippet>59</a>
+<a href=#60 id=60 data-nosnippet>60</a>	Row.Measure = Common::Notice::ContainerMeasure {
+<a href=#61 id=61 data-nosnippet>61</a>		Unit:Common::Notice::ContainerUnit::One(),
+<a href=#62 id=62 data-nosnippet>62</a>		Count:Common::Notice::ContainerCount::New(Entries <span class="kw">as </span>u64),
+<a href=#63 id=63 data-nosnippet>63</a>		Weight:Common::Notice::ContainerWeight::New(Bytes <span class="kw">as </span>u64),
+<a href=#64 id=64 data-nosnippet>64</a>		Coverage:Common::Notice::ContainerRatio::Coverage(Common::Notice::ContainerCount::New(Entries <span class="kw">as </span>u64), Common::Notice::ContainerCount::New(Entries <span class="kw">as </span>u64)),
+<a href=#65 id=65 data-nosnippet>65</a>		Fulfillment:Common::Notice::ContainerRatio::default(),
+<a href=#66 id=66 data-nosnippet>66</a>		Support_Score:Common::Notice::ContainerScore::New(<span class="number">0.0</span>, Common::Notice::ContainerWeight::New(Bytes <span class="kw">as </span>u64)),
+<a href=#67 id=67 data-nosnippet>67</a>		Disabled:Common::Notice::ContainerCount::Zero(),
+<a href=#68 id=68 data-nosnippet>68</a>	};
+<a href=#69 id=69 data-nosnippet>69</a>	Row
+<a href=#70 id=70 data-nosnippet>70</a>}
+<a href=#71 id=71 data-nosnippet>71</a>
+<a href=#72 id=72 data-nosnippet>72</a><span class="kw">use </span><span class="kw">crate</span>::AssetMemoryMap::{CacheStat, Map};
 </code></pre></div></section></main></body></html>

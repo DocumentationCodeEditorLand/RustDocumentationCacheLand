@@ -1,1 +1,1 @@
-window.SIDEBAR_ITEMS = {"mod":["AsBrotliSlice","AsSlice","BrotliLength","LastUsedTick","MatchesWeakETag","Touch","WeakETag"],"struct":["Struct"]};
+window.SIDEBAR_ITEMS = {"mod":["AsBrotliSlice","AsSlice","BrotliLength","LastUsedTick","MatchesWeakETag","Touch","WeakETag"],"struct":["AssetMemoryMapEntryRow"]};
